@@ -1,0 +1,9 @@
+body{
+    background-color: antiquewhite;
+}
+li:nth-child(odd){
+    background-color: lightblue;
+}
+li:nth-child(even){
+    background-color: #b4f080;
+}

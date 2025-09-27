@@ -1,0 +1,26 @@
+body{
+    background-color: antiquewhite;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 20px;
+}
+.username{
+    background-color: rgb(255, 0, 0);
+    align-self: up;
+}
+.important{
+    color: red;
+    font-size: xx-small;
+}
+#payment{
+    background-color: #ffffff;
+    border: ridge, 5px;
+    border-color: antiquewhite;
+    border-radius: 5px;
+}
+#payment:hover{
+    background-color: lightyellow;
+    cursor: pointer;
+}
+.enter{
+    background-color: blue;
+}

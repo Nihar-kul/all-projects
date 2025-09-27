@@ -1,0 +1,17 @@
+body{
+    background-color: bisque;
+}
+a:link{
+    color: #ff5858
+}
+a:hover{
+    color: #2897ff;
+    font-size: 20px;
+}
+a:active{
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+}
+a:visited{
+    color: rgb(255, 136, 0);
+}

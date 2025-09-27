@@ -1,0 +1,16 @@
+body{
+    margin: 0px;
+}
+.box{
+    border: 5px solid;
+    font-size: 50px;
+    width: 250px;
+    height: 250px;
+    margin: auto
+}
+#box1{
+    background-color: #ff1b1b;
+}
+#box2{
+    background-color: #00c3ff;
+}

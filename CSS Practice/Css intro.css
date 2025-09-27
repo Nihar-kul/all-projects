@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: blue; /* Change text color of all paragraphs */
+}
+
+#unique-list {
+    background-color: lightgray; /* Unique background for the unordered list */
+}
+
+.highlight {
+    background-color: yellow; /* Highlight for the table row */
+}
+
+a:link {
+    color: #ff5858; /* Default link color */
+}
+
+a:hover {
+    color: #2897ff; /* Change color on hover */
+    font-size: 20px; /* Change font size on hover */
+}

@@ -1,0 +1,15 @@
+.container{
+    background-color: #8e9393;
+    height: 100vh
+}
+.box{
+    background-color: whitesmoke;
+    border: 2px solid;
+    padding: 10px;
+    box-sizing: border-box;
+    height: auto;
+    width: 50%;
+    float: left;
+
+    min-height: 50%;
+}

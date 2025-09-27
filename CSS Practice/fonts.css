@@ -1,0 +1,9 @@
+h1{
+    font-family:"Monsieur La Doulaise", Georgia, 'Times New Roman', Times, serif
+}
+p{
+    font-family: monospace, 'Courier New', Courier, monospace ;
+    font-size: 14px;
+    font-weight: 100;
+    font-style: italic;
+}

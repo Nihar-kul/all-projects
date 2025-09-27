@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Form</title>
+    <link rel="stylesheet" href="/CSS Practice/form.css">
+</head>
+<body>
+    
+    <form action="index.php" method="POST" enctype="multipart/form-data">
+        
+        <span class="username">
+        <label for="username">Username:</label>
+        </span>
+        <input type="username" id="enter username" placeholder="BroCode" minlenght="6" maxlength="15" required><br>
+    
+        <label for="password">Password:</label>
+        <input type="password" id="enter password" minlength="8" maxlength="15" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="enter your email" placholder="XYZ@gamil.com" required><br>
+
+        <label for="phone number">Phone NO.:</label>
+        <input type="tel" id="enter phone number" placeholder="1234567890" pattern="[0-9]{5}-[0-9]{5}" required><br>
+
+        <label for="birthday">Birthday:</label>
+        <input type="date" id="birthday"><br>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" min="0" max="15" value="1"><br>
+
+        <label for="title">Title:</label>
+
+        <label for="Mr.">Mr.</label>
+        <input type="radio" id="Mr." value="Mr." name="title">
+
+        <label for="Mrs.">Mrs.</label>
+        <input type="radio" id="Mrs." value="Mrs." name="title">
+
+        <label for="Ms.">Ms.</label>
+        <input type="radio" id="Ms." value="Ms." name="title">
+
+        <label for="Dr.">Dr.</label>
+        <input type="radio" id="Dr." value="Dr." name="title"><br>
+
+        <label for="payment" class="dropdown">Payment:</label>
+        <select id="payment">
+            <option value="visa" a href="">Visa</option>
+            <option value="mastercard" a href="">Mastercard</option>
+            <option value="giftcard" a href="">Giftcard</option>
+            <option value="netbanking" id="netbanking" a href="">Netbanking</option>
+        </select><br>
+
+
+        <label for="terms and conditions">Terms and Condition:</label>
+        <input type="checkbox" id="terms and conditions" required><br>
+
+        <label for="comment">Comment:</label>
+        <input id="comment" rows="5" cols="10"></textarea><br>
+
+        <label for="file">File:</label>
+        <input type="file" id="file" accept="image/png, image/jpeg"><br> 
+
+        <input type="RESET" id="Rest Form"><br>
+        <input type="SUBMIT" id="Submit Form"><br>
+
+        <p class="important">*Highlighted in red to be filled complusory</p>
+
+    </form>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

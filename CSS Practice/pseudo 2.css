@@ -1,0 +1,9 @@
+body{
+    background-color: #ffff7e;
+}
+li:hover{
+    background-color: aqua;
+}
+li:not(:hover){
+    background-color: #ffcb49;
+}

@@ -1,0 +1,31 @@
+body{
+    background-color: antiquewhite;
+}
+h1::first-letter{
+    font-size: 100px;
+    font-style: italic;
+}
+p::first-line{
+     background-color: aqua;
+}
+p::selection{
+    color: red;
+    background-color: skyblue;
+}
+#fruits li::before{
+    content: "👍";
+}
+#apple::after{
+    content: "🍎";
+}
+#banana::after{
+    content: "🍌";
+}
+#cherry::after{
+    content: "🍒";
+}
+#fruits li::marker{
+    content: "✅";
+    color: rgb(41, 255, 41);
+    font-size: 20px;
+}
